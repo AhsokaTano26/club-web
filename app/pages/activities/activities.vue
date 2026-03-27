@@ -1,7 +1,7 @@
 <template>
   <div class="space-y-12 pb-24">
     <PageHeader
-        title="Archive"
+        title="Activities"
         :count="allBlogs?.length|| 0"
         subTitle="记录同好会的点滴与未来计划 · SYNC LOGS"
         :themeColor="themeConfig.primaryColor"
@@ -67,5 +67,5 @@ const paginatedBlogs = computed(() => {
   return allBlogs.value.slice(start, start + pageSize)
 })
 
-useHead({ title: '联协映像' })
+useHead({ title: '联协活动' })
 </script>
